@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 🔭 I’m currently working on [@Globoplay](https://globoplay.globo.com/)
-- 🌱 I’m currently studying Computer Engineering at [@CEFET-MG](https://www.cefetmg.br/)
+- 🎓 Bachelor's degree in Computer Engineering. [@CEFET-MG](https://www.cefetmg.br/)
 
 <div align="center">
   <a href="https://github.com/thteixeirap">
